@@ -3,3 +3,9 @@ Welcome to the kexec_uefi wiki!
 As UEFI PE format kernel image is more popular, it urges a bailout to kexec reboot those kinds of images.
 
 That method should support various PE format, an ideal way is to obey UEFI specification. As a result efi-stub and the method communicate through UEFI specification, which is more reliable.
+
+
+Some requirements from the existing efi-stub
+  - GRUB needs block I/O
+  - systemd-stub/UKI needs file I/O to look for sidecars
+  - zboot
