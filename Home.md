@@ -9,3 +9,8 @@ Some requirements from the existing efi-stub
   - GRUB needs block I/O
   - systemd-stub/UKI needs file I/O to look for sidecars
   - zboot
+
+The challenges:
+
+TPM
+device driver required by 
