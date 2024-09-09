@@ -13,4 +13,5 @@ Some requirements from the existing efi-stub
 The challenges:
 
 TPM
-device driver required by 
+device drivers
+the stub's execution can not change the system's state unexpected by linux kernel
